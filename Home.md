@@ -9,6 +9,7 @@ Overall I spent about a day reading through the brief, planning and then writing
 * Split the the events over multiple pages using pagination instead of displaying them all in one page.
 * For each event I would link to a page which would display the full details of the event (such as the venue)
 * Add some hover effects to the event cards. So for example each event would only show a short extract of the description. When a user hovers over this it would reveal the full description.
+* Spend more time looking at how to get the event details, button to match the height of each event on that row.
 * I would return a message that tells the user there is no events that match their search when a user searches for an event that doesn't exist
 
 * What steps did you take to make sure your application is extensible/scalable and
